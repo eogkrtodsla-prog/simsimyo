@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상암월드교회 미디어팀 리크루팅</title>
+    <style>
+        /* 프리미엄 스타일링 */
+        :root {
+            --primary-color: #111;
+            --accent-color: #007AFF;
+            --bg-color: #F5F5F7;
+            --card-bg: #FFFFFF;
+            --text-main: #1D1D1F;
+            --text-sub: #86868B;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "San Francisco", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 메인 컨테이너 */
+        .container {
+            width: 100%;
+            max-width: 600px;
+            background: var(--card-bg);
+            padding: 60px 40px;
+            margin: 40px 20px;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        /* 헤더 섹션 */
+        .header { margin-bottom: 50px; }
+        .logo {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #111 0%, #555 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: var(--text-sub);
+            font-weight: 400;
+        }
+
+        /* 역할 소개 카드 */
+        .roles {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 40px;
+            text-align: left;
+        }
+        .role-card {
+            background: #F9F9FB;
+            padding: 20px 25px;
+            border-radius: 16px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+        .role-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            background: #fff;
+        }
+        .role-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-main);
+            display: block;
+            margin-bottom: 4px;
+        }
+        .role-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+        }
+
+        /* 버튼 스타일 */
+        .btn-group { margin-top: 20px; }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 18px 0;
+            background-color: var(--primary-color);
+            color: white;
+            font-size: 17px;
+            font-weight: 600;
+            border-radius: 14px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .btn:hover {
+            background-color: #333;
+            transform: scale(1.02);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        /* 푸터 */
+        .footer {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+            font-size: 13px;
+            color: #999;
+        }
+        .contact-info {
+            font-weight: 600;
+            color: #555;
+            margin-top: 5px;
+            display: block;
+        }
+
+        /* 모바일 최적화 */
+        @media (max-width: 480px) {
+            .container { margin: 0; border-radius: 0; padding: 50px 25px; min-height: 100vh; }
+            h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <span class="logo">Sangam World Church</span>
+            <h1>예배의 감동을<br>디자인하다.</h1>
+            <p class="subtitle">당신의 섬김이 누군가에게는<br>하나님을 만나는 통로가 됩니다.</p>
+        </div>
+
+        <div class="roles">
+            <div class="role-card">
+                <span class="role-title">🎥 영상 촬영 & 중계</span>
+                <span class="role-desc">예배의 현장을 생생하게 담아냅니다.</span>
+            </div>
+            <div class="role-card">
+                <span class="role-title">💻 PPT & 자막 송출</span>
+                <span class="role-desc">성도들이 찬양과 말씀에 집중하도록 돕습니다.</span>
+            </div>
+            <div class="role-card">
+                <span class="role-title">🎚 음향 엔지니어</span>
+                <span class="role-desc">가장 아름다운 소리로 예배를 채웁니다.</span>
+            </div>
+            <div class="role-card">
+                <span class="role-title">🎨 콘텐츠 디자인 & 편집</span>
+                <span class="role-desc">영감 있는 이미지와 영상을 제작합니다.</span>
+            </div>
+        </div>
+
+        <div class="btn-group">
+            <a href="#" class="btn">미디어팀 지원하기</a>
+        </div>
+
+        <div class="footer">
+            상암월드교회 미디어팀<br>
+            <span class="contact-info">문의: 팀장 010-0000-0000</span>
+        </div>
+    </div>
+
+</body>
+</html>
